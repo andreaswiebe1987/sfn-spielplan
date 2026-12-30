@@ -1,0 +1,498 @@
+[
+  {
+    "id": "sfn-weiblich",
+    "name": "MJE",
+    "color": "#1f6f43",
+    "url": "https://hvnb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/teamPortrait?teamtable=2275026&pageState=rueckrunde&championship=HRWN+26%2F27&group=529223",
+    "games": [
+      {
+        "id": "2027-01-09-15:00-sv-rot-weiss-damme",
+        "date": "2027-01-09",
+        "time": "15:00",
+        "opponent": "SV Rot-Weiß Damme",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-01-22-00:00-tus-bramsche",
+        "date": "2027-01-22",
+        "time": "",
+        "opponent": "TuS Bramsche",
+        "venue": "Sporthalle Bramsche IGS · Malgartener Straße 58, 49565 Bramsche",
+        "home": false
+      },
+      {
+        "id": "2027-02-07-09:30-hsg-hunte-aue-loewen",
+        "date": "2027-02-07",
+        "time": "09:30",
+        "opponent": "HSG Hunte-Aue Löwen",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-02-14-16:00-tv-dinklage",
+        "date": "2027-02-14",
+        "time": "16:00",
+        "opponent": "TV Dinklage",
+        "venue": "Dinklage, SH 2 SZ · Schulstraße, 49413 Dinklage",
+        "home": false
+      },
+      {
+        "id": "2027-02-20-10:00-tv-cloppenburg",
+        "date": "2027-02-20",
+        "time": "10:00",
+        "opponent": "TV Cloppenburg",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-02-28-13:00-tus-lemfoerde",
+        "date": "2027-02-28",
+        "time": "13:00",
+        "opponent": "TuS Lemförde",
+        "venue": "Lemförde, SZ · Stettiner Str. 35, 49448 Lemförde",
+        "home": false
+      },
+      {
+        "id": "2027-03-14-09:00-bv-garrel",
+        "date": "2027-03-14",
+        "time": "09:00",
+        "opponent": "BV Garrel",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-04-11-13:00-tus-bw-lohne",
+        "date": "2027-04-11",
+        "time": "13:00",
+        "opponent": "TuS BW Lohne",
+        "venue": "Lohne, SH · An der Kirchenziegelei, 49393 Lohne",
+        "home": false
+      }
+    ],
+    "lastSync": "2026-12-30T22:20:15.000Z",
+    "syncError": null
+  },
+  {
+    "id": "team-1798668101891",
+    "name": "WJF II",
+    "color": "#2563eb",
+    "clubName": "SFN Vechta II",
+    "url": "https://hvnb-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/teamPortrait?teamtable=2274360&pageState=rueckrunde&championship=HRWN+26%2F27&group=489115",
+    "games": [
+      {
+        "id": "2027-01-24-11:00-sfn-vechta",
+        "date": "2027-01-24",
+        "time": "11:00",
+        "opponent": "SFN Vechta",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": false
+      },
+      {
+        "id": "2027-02-14-11:30-tus-bw-lohne-ii",
+        "date": "2027-02-14",
+        "time": "11:30",
+        "opponent": "TuS BW Lohne II",
+        "venue": "Lohne, SH · An der Kirchenziegelei, 49393 Lohne",
+        "home": false
+      },
+      {
+        "id": "2027-02-14-12:30-tus-bw-lohne",
+        "date": "2027-02-14",
+        "time": "12:30",
+        "opponent": "TuS BW Lohne",
+        "venue": "Lohne, SH · An der Kirchenziegelei, 49393 Lohne",
+        "home": true
+      },
+      {
+        "id": "2027-03-13-11:00-sv-hoeltinghausen",
+        "date": "2027-03-13",
+        "time": "11:00",
+        "opponent": "SV Höltinghausen",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": false
+      },
+      {
+        "id": "2027-03-13-13:00-bv-garrel",
+        "date": "2027-03-13",
+        "time": "13:00",
+        "opponent": "BV Garrel",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-04-24-11:05-sv-cappeln-ii",
+        "date": "2027-04-24",
+        "time": "11:05",
+        "opponent": "SV Cappeln II",
+        "venue": "Cappeln, SH · Schulstraße 10, 49692 Cappeln",
+        "home": true
+      },
+      {
+        "id": "2027-04-24-12:00-sv-cappeln",
+        "date": "2027-04-24",
+        "time": "12:00",
+        "opponent": "SV Cappeln",
+        "venue": "Cappeln, SH · Schulstraße 10, 49692 Cappeln",
+        "home": false
+      }
+    ],
+    "lastSync": "2026-12-30T22:24:56.000Z",
+    "syncError": null
+  },
+  {
+    "id": "sfn-mjf",
+    "name": "MJF Ost",
+    "color": "#c2410c",
+    "clubName": "SFN Vechta",
+    "url": "",
+    "games": [
+      {
+        "id": "2027-01-10-11:30-bv-garrel",
+        "date": "2027-01-10",
+        "time": "11:30",
+        "opponent": "BV Garrel",
+        "venue": "Cloppenburg, TVC-SH · Schulstraße, 49661 Cloppenburg",
+        "home": false
+      },
+      {
+        "id": "2027-01-10-12:30-tv-cloppenburg",
+        "date": "2027-01-10",
+        "time": "12:30",
+        "opponent": "TV Cloppenburg",
+        "venue": "Cloppenburg, TVC-SH · Schulstraße, 49661 Cloppenburg",
+        "home": false
+      },
+      {
+        "id": "2027-02-14-10:00-sv-rot-weiss-damme",
+        "date": "2027-02-14",
+        "time": "10:00",
+        "opponent": "SV Rot-Weiß Damme",
+        "venue": "Damme, HS · Schützenstraße 1, 49401 Damme",
+        "home": true
+      },
+      {
+        "id": "2027-02-14-11:00-tus-lemfoerde",
+        "date": "2027-02-14",
+        "time": "11:00",
+        "opponent": "TuS Lemförde",
+        "venue": "Damme, HS · Schützenstraße 1, 49401 Damme",
+        "home": true
+      },
+      {
+        "id": "2027-03-14-10:00-tv-dinklage",
+        "date": "2027-03-14",
+        "time": "10:00",
+        "opponent": "TV Dinklage",
+        "venue": "Dinklage, SH 2 SZ · Schulstraße, 49413 Dinklage",
+        "home": false
+      },
+      {
+        "id": "2027-03-14-11:00-tus-bw-lohne",
+        "date": "2027-03-14",
+        "time": "11:00",
+        "opponent": "TuS BW Lohne",
+        "venue": "Dinklage, SH 2 SZ · Schulstraße, 49413 Dinklage",
+        "home": false
+      },
+      {
+        "id": "2027-04-17-10:00-bv-garrel",
+        "date": "2027-04-17",
+        "time": "10:00",
+        "opponent": "BV Garrel",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": false
+      },
+      {
+        "id": "2027-04-17-12:00-tv-cloppenburg",
+        "date": "2027-04-17",
+        "time": "12:00",
+        "opponent": "TV Cloppenburg",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": false
+      }
+    ],
+    "lastSync": "2026-12-30T22:28:30.000Z",
+    "syncError": null
+  },
+  {
+    "id": "sfn-mjd",
+    "name": "MJD Ost",
+    "color": "#7e22ce",
+    "clubName": "SFN Vechta II",
+    "url": "",
+    "games": [
+      {
+        "id": "2027-01-24-16:30-tus-bw-lohne",
+        "date": "2027-01-24",
+        "time": "16:30",
+        "opponent": "TuS BW Lohne",
+        "venue": "Lohne, SH · An der Kirchenziegelei, 49393 Lohne",
+        "home": false
+      },
+      {
+        "id": "2027-02-06-13:30-sv-quitt-ankum-ii",
+        "date": "2027-02-06",
+        "time": "13:30",
+        "opponent": "SV Quitt Ankum II",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-02-21-15:00-thc-westerkappeln",
+        "date": "2027-02-21",
+        "time": "15:00",
+        "opponent": "THC Westerkappeln",
+        "venue": "Westerkappeln, SH · Osnabrücker Straße, 49492 Westerkappeln",
+        "home": false
+      },
+      {
+        "id": "2027-02-28-13:00-sv-rot-weiss-damme",
+        "date": "2027-02-28",
+        "time": "13:00",
+        "opponent": "SV Rot-Weiß Damme",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-03-17-17:00-sfn-vechta",
+        "date": "2027-03-17",
+        "time": "17:00",
+        "opponent": "SFN Vechta",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-04-10-11:15-tus-lemfoerde-ii",
+        "date": "2027-04-10",
+        "time": "11:15",
+        "opponent": "TuS Lemförde II",
+        "venue": "Lemförde, SZ · Stettiner Str. 35, 49448 Lemförde",
+        "home": false
+      },
+      {
+        "id": "2027-04-18-11:00-tv-01-bohmte",
+        "date": "2027-04-18",
+        "time": "11:00",
+        "opponent": "TV 01 Bohmte",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      }
+    ],
+    "lastSync": "2026-12-30T22:30:55.000Z",
+    "syncError": null
+  },
+  {
+    "id": "sfn-wje-ii",
+    "name": "WJE II",
+    "color": "#0f766e",
+    "clubName": "SFN Vechta II",
+    "defaultExcluded": true,
+    "url": "",
+    "games": [
+      {
+        "id": "2027-01-23-10:00-sv-rot-weiss-damme-ii",
+        "date": "2027-01-23",
+        "time": "10:00",
+        "opponent": "SV Rot-Weiß Damme II",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-02-06-10:30-sv-falke-steinfeld-ii",
+        "date": "2027-02-06",
+        "time": "10:30",
+        "opponent": "SV Falke Steinfeld II",
+        "venue": "Steinfeld, SZ · Am Mühlenbach 5, 49439 Steinfeld",
+        "home": false
+      },
+      {
+        "id": "2027-02-14-13:00-sv-falke-steinfeld-iii",
+        "date": "2027-02-14",
+        "time": "13:00",
+        "opponent": "SV Falke Steinfeld III",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-02-20-13:00-tus-frisia-goldenstedt-ii",
+        "date": "2027-02-20",
+        "time": "13:00",
+        "opponent": "TuS Frisia Goldenstedt II",
+        "venue": "Goldenstedt, SZ · An der Marienschule, 49424 Goldenstedt",
+        "home": false
+      },
+      {
+        "id": "2027-02-28-12:00-tv-dinklage-ii",
+        "date": "2027-02-28",
+        "time": "12:00",
+        "opponent": "TV Dinklage II",
+        "venue": "Dinklage, SH 2 SZ · Schulstraße, 49413 Dinklage",
+        "home": false
+      },
+      {
+        "id": "2027-03-07-17:00-sv-cappeln-ii",
+        "date": "2027-03-07",
+        "time": "17:00",
+        "opponent": "SV Cappeln II",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-03-13-14:30-sv-sw-osterfeine-ii",
+        "date": "2027-03-13",
+        "time": "14:30",
+        "opponent": "SV SW Osterfeine II",
+        "venue": "Damme-Osterfeine, VSH SWO · Klünenberg 11, 49401 Damme (OT Osterfeine)",
+        "home": false
+      },
+      {
+        "id": "2027-04-18-09:00-sv-quitt-ankum",
+        "date": "2027-04-18",
+        "time": "09:00",
+        "opponent": "SV Quitt Ankum",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      }
+    ],
+    "lastSync": "2026-12-30T22:45:46.000Z",
+    "syncError": null
+  },
+  {
+    "id": "sfn-wjf-i",
+    "name": "WJF I",
+    "color": "#be123c",
+    "clubName": "SFN Vechta",
+    "defaultExcluded": true,
+    "url": "",
+    "games": [
+      {
+        "id": "2027-01-24-11:00-sfn-vechta-ii",
+        "date": "2027-01-24",
+        "time": "11:00",
+        "opponent": "SFN Vechta II",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-02-14-09:30-tus-bw-lohne-ii",
+        "date": "2027-02-14",
+        "time": "09:30",
+        "opponent": "TuS BW Lohne II",
+        "venue": "Lohne, SH · An der Kirchenziegelei, 49393 Lohne",
+        "home": true
+      },
+      {
+        "id": "2027-02-14-10:30-tus-bw-lohne",
+        "date": "2027-02-14",
+        "time": "10:30",
+        "opponent": "TuS BW Lohne",
+        "venue": "Lohne, SH · An der Kirchenziegelei, 49393 Lohne",
+        "home": false
+      },
+      {
+        "id": "2027-03-13-10:00-sv-hoeltinghausen",
+        "date": "2027-03-13",
+        "time": "10:00",
+        "opponent": "SV Höltinghausen",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-03-13-12:00-bv-garrel",
+        "date": "2027-03-13",
+        "time": "12:00",
+        "opponent": "BV Garrel",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": false
+      },
+      {
+        "id": "2027-04-24-09:15-sv-cappeln",
+        "date": "2027-04-24",
+        "time": "09:15",
+        "opponent": "SV Cappeln",
+        "venue": "Cappeln, SH · Schulstraße 10, 49692 Cappeln",
+        "home": false
+      },
+      {
+        "id": "2027-04-24-10:10-sv-cappeln-ii",
+        "date": "2027-04-24",
+        "time": "10:10",
+        "opponent": "SV Cappeln II",
+        "venue": "Cappeln, SH · Schulstraße 10, 49692 Cappeln",
+        "home": true
+      }
+    ],
+    "lastSync": "2026-12-30T22:50:17.000Z",
+    "syncError": null
+  },
+  {
+    "id": "sfn-wjf-iii",
+    "name": "WJF III",
+    "color": "#047857",
+    "clubName": "SFN Vechta III",
+    "defaultExcluded": true,
+    "url": "",
+    "games": [
+      {
+        "id": "2027-01-24-09:30-tus-frisia-goldenstedt",
+        "date": "2027-01-24",
+        "time": "09:30",
+        "opponent": "TuS FRISIA Goldenstedt",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true,
+        "note": "Spiel wurde verlegt"
+      },
+      {
+        "id": "2027-02-13-10:00-tus-bw-lohne-iv",
+        "date": "2027-02-13",
+        "time": "10:00",
+        "opponent": "TuS BW Lohne IV",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": false
+      },
+      {
+        "id": "2027-02-13-13:00-tus-bw-lohne-iii",
+        "date": "2027-02-13",
+        "time": "13:00",
+        "opponent": "TuS BW Lohne III",
+        "venue": "Vechta-West, SH · Brüsseler Str. 37, 49377 Vechta",
+        "home": true
+      },
+      {
+        "id": "2027-03-13-11:00-gw-muehlen",
+        "date": "2027-03-13",
+        "time": "11:00",
+        "opponent": "GW Mühlen",
+        "venue": "Goldenstedt, SZ · An der Marienschule, 49424 Goldenstedt",
+        "home": true
+      },
+      {
+        "id": "2027-03-13-12:00-tv-dinklage-ii",
+        "date": "2027-03-13",
+        "time": "12:00",
+        "opponent": "TV Dinklage II",
+        "venue": "Goldenstedt, SZ · An der Marienschule, 49424 Goldenstedt",
+        "home": false
+      },
+      {
+        "id": "2027-04-11-11:00-tv-cloppenburg",
+        "date": "2027-04-11",
+        "time": "11:00",
+        "opponent": "TV Cloppenburg",
+        "venue": "Cloppenburg, TVC-SH · Schulstraße, 49661 Cloppenburg",
+        "home": true
+      },
+      {
+        "id": "2027-04-11-13:00-sv-hoeltinghausen-ii",
+        "date": "2027-04-11",
+        "time": "13:00",
+        "opponent": "SV Höltinghausen II",
+        "venue": "Cloppenburg, TVC-SH · Schulstraße, 49661 Cloppenburg",
+        "home": false
+      }
+    ],
+    "lastSync": "2026-12-30T23:50:17.000Z",
+    "syncError": null
+  }
+]
